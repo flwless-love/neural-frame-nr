@@ -2,12 +2,12 @@
   <img src="media/neural-frame.png" alt="Neural Frame" width="380">
 </p>
 
-<h1 align="center">Neural Frame 2.2</h1>
+<h1 align="center">Neural Frame 2.3</h1>
 
 <p align="center"><strong>Neural Rendering, Frame Gen e PS5 Streaming no Windows</strong></p>
 <p align="center">
   <a href="#downloads">Downloads</a> ·
-  <a href="#novidades-da-22">Novidades da 2.2</a> ·
+  <a href="#novidades-da-23">Novidades da 2.3</a> ·
   <a href="#como-usar">Como usar</a> ·
   <a href="#ps5-streaming">PS5 Streaming</a> ·
   <a href="#comunidade-e-apoio">Comunidade e apoio</a> ·
@@ -16,7 +16,7 @@
 
 ## Downloads
 
-Escolha a série da sua GPU NVIDIA RTX. As duas opções abaixo são da versão **2.2 para Windows**.
+Escolha a edição para a sua GPU. Os downloads abaixo são da versão **2.3 para Windows**.
 
 | Série | Arquitetura | Portátil | Instalador |
 | --- | --- | --- | --- |
@@ -24,23 +24,25 @@ Escolha a série da sua GPU NVIDIA RTX. As duas opções abaixo são da versão 
 | **RTX 3000** | Ampere | [Baixar ZIP][p30] | [Baixar EXE][i30] |
 | **RTX 4000** | Ada Lovelace | [Baixar ZIP][p40] | [Baixar EXE][i40] |
 | **RTX 5000** | Blackwell | [Baixar ZIP][p50] | [Baixar EXE][i50] |
+| **AMD Radeon** | Radeon | [Baixar ZIP][pamd] | [Baixar EXE][iamd] |
 
 - **Portátil** · Extraia a pasta inteira do ZIP e abra `NeuralFrame.exe`.
-- **Instalador** · Execute o EXE da sua série. Ele inclui os componentes NVIDIA Video Effects correspondentes para o NVIDIA Upscaling.
+- **Instalador** · Execute o EXE da sua edição. Os instaladores RTX incluem os componentes NVIDIA Video Effects correspondentes para o NVIDIA Upscaling.
+- **Licenças e créditos** · Consulte `Licenses` e `RemotePlay/Licenses`. Os componentes de Neural Rendering têm termos próprios para código, runtimes e modelos.
 
-[Release 2.2 e notas completas](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.2) · [Versões anteriores](https://github.com/flwless-love/neural-frame-nr/releases)
+[Release 2.3 e notas completas](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.3) · [Versões anteriores](https://github.com/flwless-love/neural-frame-nr/releases)
 
-## Novidades da 2.2
+## Novidades da 2.3
 
 | Recurso | O que mudou |
 | --- | --- |
-| **Frame Gen** | Ajustes na cadência do VFG para reduzir pulos em giros de câmera e suavizar variações de FPS. Remoção automática de quadros duplicados aplicável durante a captura por placa em modos compatíveis. |
-| **FPS real** | O painel mostra os FPS reais da fonte abaixo da latência. O indicador de Frame Gen mostra a taxa de saída. |
-| **Neural Rendering** | Ajustes no fluxo óptico para reduzir piscadas, camadas controladas por slider e resoluções agrupadas na aba Qualidade. |
-| **Painel e gravação** | Cores do painel acessíveis no topo, estatísticas do PC em cartão compacto e guia de captura para OBS com acesso ao plugin Spout2. |
-| **PS5 Streaming** | Caminho adicional para obter o ID da PSN e relatórios que distinguem pausas na chegada do vídeo, na decodificação e na fila de exibição. |
+| **Neural Rendering** | Menos rastros em movimento com várias camadas, brilho mais estável com a Força da edição alta e menos etapas separadas na GPU para os ajustes de imagem em SDR. |
+| **Frame Gen** | Cadência ajustada para captura a 30 e 60 FPS. A remoção automática de duplicados é o padrão em perfis novos com placa de captura. Os ajustes são salvos automaticamente. |
+| **Captura e upscaling** | Seleção de FPS para janela e área de trabalho, correção do limite de FPS de saída e quatro níveis de RTX Video SR nas GPUs compatíveis. |
+| **PS5 Streaming** | Recuperação do vídeo após interrupções via PSN, troca de decodificador quando necessário e editor com símbolos do DualSense para mapear teclado e mouse. |
+| **Painel** | Verificação de latência, proteção de mira e legendas, cores Violeta e Laranja e vidro mais transparente no ajuste máximo. |
 
-A recuperação automática para o erro **CUDA 700** no **VFG Médio** é específica da série **RTX 4000**. A confirmação em jogo nos computadores afetados e a investigação de engasgos intermitentes via PSN continuam em andamento.
+A recuperação automática para o erro **CUDA 700** no **VFG Médio** é específica da série **RTX 4000**. A confirmação em jogo nos computadores afetados continua em andamento.
 
 ## Como usar
 
@@ -60,7 +62,7 @@ A recuperação automática para o erro **CUDA 700** no **VFG Médio** é espec�
 
 ### Frame Gen e quadros duplicados
 
-Se sua placa de captura envia 60 FPS e o jogo roda a 30 FPS ou menos, experimente **Frame Gen → Captura → Remover quadros duplicados → Remoção automática**. O filtro acompanha as mudanças na imagem, e o VFG interpola entre os quadros distintos. Por exemplo, 27 FPS na fonte podem resultar em uma saída perto de 54 FPS com VFG 2×, conforme a carga e o ritmo da captura.
+Se sua placa de captura envia 60 FPS e o jogo roda a 30 FPS ou menos, confira **Frame Gen → Captura → Remover quadros duplicados → Remoção automática**. Esta opção vem ligada em perfis novos com placa de captura. O filtro acompanha as mudanças na imagem, e o VFG interpola entre os quadros distintos. Por exemplo, 27 FPS na fonte podem resultar em uma saída perto de 54 FPS com VFG 2×, conforme a carga e o ritmo da captura.
 
 Use **Hyper Motion** na RTX 2000. O NVIDIA VFG é experimental na RTX 3000 e é o método recomendado nas séries RTX 4000 e RTX 5000.
 
@@ -79,6 +81,8 @@ O **RTX Video HDR** converte SDR em HDR em um monitor compatível. Para um sinal
 | **Controle pela rede com vídeo HDMI** | Conecte o PS5 pela rede para enviar comandos e use a placa HDMI como fonte de vídeo. |
 
 Você pode ajustar codec, decodificação, bitrate e resolução do stream. Os modos de 30 ou 60 FPS são opções da transmissão. Para dúvidas de configuração no console, consulte o guia oficial. [Configurações de Uso remoto do PlayStation](https://www.playstation.com/pt-br/support/games/remote-play-settings/)
+
+**Ativar teclado e mouse** vem desligado e fica à esquerda de **Configurar controles**. No editor, personalize os comandos do DualSense e clique em **Salvar** para usar o mapa nas próximas conexões. Durante o vídeo, **Ctrl + Shift + M** alterna a mira pelo mouse quando a emulação está ligada.
 
 ## OBS e suporte
 
@@ -105,35 +109,37 @@ Este repositório público reúne a documentação e os downloads do aplicativo.
 
 ## English
 
-**Neural Frame 2.2** brings real-time Neural Rendering, frame generation, upscaling and PS5 Remote Play to Windows. It can process video from an HDMI capture card, a game or app window, a desktop display, or a PS5 stream.
+**Neural Frame 2.3** brings real-time Neural Rendering, frame generation, upscaling and PS5 Remote Play to Windows. It can process video from an HDMI capture card, a game or app window, a desktop display, or a PS5 stream.
 
-[Downloads for Windows](#downloads-for-windows) · [What's new](#whats-new-in-22) · [Getting started](#getting-started) · [PS5 Remote Play](#ps5-remote-play) · [Community and support](#community-and-support)
+[Downloads for Windows](#downloads-for-windows) · [What's new](#whats-new-in-23) · [Getting started](#getting-started) · [PS5 Remote Play](#ps5-remote-play) · [Community and support](#community-and-support)
 
 ### Downloads for Windows
 
-| NVIDIA GPU | Architecture | Portable | Installer |
+| GPU | Architecture | Portable | Installer |
 | --- | --- | --- | --- |
 | **RTX 2000 series** | Turing | [Download ZIP][p20] | [Download EXE][i20] |
 | **RTX 3000 series** | Ampere | [Download ZIP][p30] | [Download EXE][i30] |
 | **RTX 4000 series** | Ada Lovelace | [Download ZIP][p40] | [Download EXE][i40] |
 | **RTX 5000 series** | Blackwell | [Download ZIP][p50] | [Download EXE][i50] |
+| **AMD Radeon** | Radeon | [Download ZIP][pamd] | [Download EXE][iamd] |
 
 - **Portable** · Extract the entire ZIP and run `NeuralFrame.exe`.
-- **Installer** · Run the EXE for your GPU series. It includes the corresponding NVIDIA Video Effects components for NVIDIA Upscaling.
+- **Installer** · Run the EXE for your GPU. RTX installers include the corresponding NVIDIA Video Effects components for NVIDIA Upscaling.
+- **Licenses and credits** · See `Licenses` and `RemotePlay/Licenses`. Neural Rendering code, runtimes, and models are subject to their respective terms.
 
-[Full 2.2 release notes](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.2) · [Previous releases](https://github.com/flwless-love/neural-frame-nr/releases)
+[Full 2.3 release notes](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.3) · [Previous releases](https://github.com/flwless-love/neural-frame-nr/releases)
 
-### What's new in 2.2
+### What's new in 2.3
 
 | Feature | What changed |
 | --- | --- |
-| **Frame Gen** | Updated VFG pacing to reduce jumps during camera pans and smooth out variations in source frame rate. Automatic duplicate-frame removal can be enabled during supported capture-card sessions. |
-| **Source and output FPS** | The performance panel shows actual source FPS below latency. The Frame Gen indicator shows output FPS. |
-| **Neural Rendering** | Optical flow changes reduce flicker. Sliders control the layers, and the related resolution settings are grouped in the Quality tab. |
-| **Interface and recording** | Panel colors are accessible from the top bar. The compact performance panel shows PC stats. The in-app OBS guide includes a link to the Spout2 plugin. |
-| **PS5 Streaming** | An additional way to get your PSN account ID, plus support logs that distinguish gaps in video delivery, decoding and the display queue. |
+| **Neural Rendering** | Reduced trails with multiple layers, steadier brightness with strong edits, and fewer separate GPU passes for SDR image adjustments. |
+| **Frame Gen** | Updated pacing for 30 and 60 FPS capture. Automatic duplicate-frame removal is the default for new capture-card profiles. Settings save automatically. |
+| **Capture and upscaling** | Capture FPS selection for windows and desktop displays, corrected output FPS cap values, and four RTX Video SR quality levels on supported GPUs. |
+| **PS5 Streaming** | Video recovery after interruptions via PSN, decoder fallback when needed, and a keyboard and mouse editor with DualSense button symbols. |
+| **Settings panel** | Latency check, crosshair and subtitle protection, Violet and Orange themes, and more transparency at the maximum glass setting. |
 
-The **RTX 4000 series** can attempt to recover from **CUDA error 700** by restarting VFG at Low quality after a Medium-quality failure. We are still validating this on affected computers and investigating intermittent PSN streaming stutters.
+The **RTX 4000 series** can attempt to recover from **CUDA error 700** by restarting VFG at Low quality after a Medium-quality failure. Validation on affected computers is still in progress.
 
 ### Getting started
 
@@ -142,7 +148,7 @@ The **RTX 4000 series** can attempt to recover from **CUDA error 700** by restar
 3. Press **Home** to open the settings panel. Use **F3** to toggle Frame Gen, **F6** to toggle Neural Rendering, and **F11** to switch fullscreen. **F7** toggles upscaling for supported PS5 Streaming sessions.
 4. Return to the home screen from the panel or press **Alt + Esc** to change inputs.
 
-If your capture card receives 60 FPS while the game runs at 30 FPS or less, try **Frame Gen → Capture → Remove duplicate frames → Automatic removal**. VFG interpolates between distinct source frames. For example, a 27 FPS source can produce close to 54 FPS in VFG 2×, depending on system load and frame pacing.
+If your capture card receives 60 FPS while the game runs at 30 FPS or less, check **Frame Gen → Capture → Remove duplicate frames → Automatic removal**. This is enabled for new capture-card profiles. VFG interpolates between distinct source frames. For example, a 27 FPS source can produce close to 54 FPS in VFG 2×, depending on system load and frame pacing.
 
 Use **Hyper Motion** on RTX 2000. NVIDIA VFG is experimental on RTX 3000 and recommended for RTX 4000 and RTX 5000. In Neural Rendering, each layer can use its own resolution or follow the default NR resolution. **RTX Video HDR** converts SDR video for HDR displays.
 
@@ -156,6 +162,8 @@ Use **Hyper Motion** on RTX 2000. NVIDIA VFG is experimental on RTX 3000 and rec
 
 Set the stream resolution, frame rate, codec, decoder and bitrate in **PS5 Streaming**. [Official PlayStation Remote Play settings](https://www.playstation.com/en-us/support/games/remote-play-settings/)
 
+**Enable keyboard and mouse** is off by default and sits to the left of **Configure controls**. Open the editor to remap DualSense inputs and select **Save** to keep the layout. During playback, **Ctrl + Shift + M** toggles mouse aiming when emulation is enabled.
+
 ### OBS and troubleshooting
 
 Open **OBS output → How to capture** for instructions on Game Capture and Spout2. You can hide panels and notifications from recordings in the session settings.
@@ -168,11 +176,13 @@ If you see a freeze, FPS drop or stutter, generate a ZIP with **Support / Logs**
 
 This repository contains the public documentation and downloads. Use the portable ZIP or installer EXE to run the Windows app. GitHub's automatically generated **Source code** archives contain the repository's documents and images.
 
-[p20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-2.2-Portable-RTX2000.zip
-[i20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-Setup-2.2-RTX2000.exe
-[p30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-2.2-Portable-RTX3000.zip
-[i30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-Setup-2.2-RTX3000.exe
-[p40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-2.2-Portable-RTX4000.zip
-[i40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-Setup-2.2-RTX4000.exe
-[p50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-2.2-Portable-RTX5000.zip
-[i50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.2/NeuralFrame-Setup-2.2-RTX5000.exe
+[p20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-2.3-Portable-RTX2000.zip
+[i20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-Setup-2.3-RTX2000.exe
+[p30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-2.3-Portable-RTX3000.zip
+[i30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-Setup-2.3-RTX3000.exe
+[p40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-2.3-Portable-RTX4000.zip
+[i40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-Setup-2.3-RTX4000.exe
+[p50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-2.3-Portable-RTX5000.zip
+[i50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-Setup-2.3-RTX5000.exe
+[pamd]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-2.3-Portable-AMD.zip
+[iamd]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.3/NeuralFrame-Setup-2.3-AMD.exe
