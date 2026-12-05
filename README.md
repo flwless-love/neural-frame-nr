@@ -2,12 +2,12 @@
   <img src="media/neural-frame.png" alt="Neural Frame" width="380">
 </p>
 
-<h1 align="center">Neural Frame 2.4</h1>
+<h1 align="center">Neural Frame 2.5</h1>
 
 <p align="center"><strong>Neural Rendering, Frame Gen e PS5 Streaming no Windows</strong></p>
 <p align="center">
   <a href="#downloads">Downloads</a> ·
-  <a href="#novidades-da-24">Novidades da 2.4</a> ·
+  <a href="#novidades-da-25">Novidades da 2.5</a> ·
   <a href="#como-usar">Como usar</a> ·
   <a href="#ps5-streaming">PS5 Streaming</a> ·
   <a href="#comunidade-e-apoio">Comunidade e apoio</a> ·
@@ -16,7 +16,7 @@
 
 ## Downloads
 
-Escolha a edição para a sua GPU. Os downloads abaixo são da versão **2.4 para Windows**.
+Escolha a edição para a sua GPU. Os downloads abaixo são da versão **2.5 para Windows**.
 
 | Série | Arquitetura | Portátil | Instalador |
 | --- | --- | --- | --- |
@@ -30,15 +30,16 @@ Escolha a edição para a sua GPU. Os downloads abaixo são da versão **2.4 par
 - **Instalador** · Execute o EXE da sua edição. Os instaladores RTX incluem os componentes NVIDIA Video Effects correspondentes para o NVIDIA Upscaling.
 - **Licenças e créditos** · Consulte `Licenses` e `RemotePlay/Licenses`. Os componentes de Neural Rendering têm termos próprios para código, runtimes e modelos.
 
-[Release 2.4 e notas completas](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.4) · [Versões anteriores](https://github.com/flwless-love/neural-frame-nr/releases)
+[Release 2.5 e notas completas](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.5) · [Versões anteriores](https://github.com/flwless-love/neural-frame-nr/releases)
 
-## Novidades da 2.4
+## Novidades da 2.5
 
-- **Neural Rendering mais estável em movimento.** Ajustes de iluminação local e de contornos reduzem piscadas durante giros e rastros em movimentos pequenos do personagem.
-- **NR e Frame Gen juntos.** A captura pode reaproveitar o NR em quadros repetidos, com processamento dos quadros distintos antes da interpolação.
-- **Mais métodos de Frame Gen.** Universal 2×, FSR 3.1 Frame Gen e Intel XeSS-FG. Seleção reorganizada no painel, com disponibilidade conforme GPU, driver e tipo de saída.
-- **Somente Frame Gen.** Abra pela tela inicial, configure o método e volte ao jogo durante a contagem. Use a saída sobre a janela ou em tela cheia.
-- **PS5 Streaming.** Sensibilidade, zona morta e DPI da mira pelo mouse, com ajustes na fila de mídia e na sincronização de início do vídeo e do áudio.
+- **Comparar o mesmo quadro.** Veja a fonte e o Neural Rendering lado a lado em Home → Qualidade. A 2.5 também revisa a referência de cor do NR em 1440p SDR.
+- **Clareza nativa 1:1.** Reduz desfoque na resolução da fonte SDR com RTX Video em GPUs compatíveis.
+- **Frame Gen.** Diagnóstico de cadência do NVIDIA VFG para 2× e 3× e novo Radeon VFG experimental para 2× em SDR.
+- **PS5 Streaming.** Leitura de analógicos e gatilhos revisada para melhorar o controle gradual na rede local e via PSN.
+- **Painel.** Fidelidade temporal junto de Camadas, estatísticas visíveis com o painel fechado e opções de sessão da placa de captura com texto maior.
+- **Edição AMD.** Frame Gen, upscaling e PS5 Streaming funcionam offline. Os componentes e pesos opcionais do Neural Rendering AMD são separados do pacote público.
 
 ## Como usar
 
@@ -105,9 +106,9 @@ Este repositório público reúne a documentação e os downloads do aplicativo.
 
 ## English
 
-**Neural Frame 2.4** brings real-time Neural Rendering, frame generation, upscaling and PS5 Remote Play to Windows. It can process video from an HDMI capture card, a game or app window, a desktop display, or a PS5 stream.
+**Neural Frame 2.5** brings real-time Neural Rendering, frame generation, upscaling and PS5 Remote Play to Windows. It can process video from an HDMI capture card, a game or app window, a desktop display, or a PS5 stream.
 
-[Downloads for Windows](#downloads-for-windows) · [What's new](#whats-new-in-23) · [Getting started](#getting-started) · [PS5 Remote Play](#ps5-remote-play) · [Community and support](#community-and-support)
+[Downloads for Windows](#downloads-for-windows) · [What's new](#whats-new-in-25) · [Getting started](#getting-started) · [PS5 Remote Play](#ps5-remote-play) · [Community and support](#community-and-support)
 
 ### Downloads for Windows
 
@@ -123,15 +124,16 @@ Este repositório público reúne a documentação e os downloads do aplicativo.
 - **Installer** · Run the EXE for your GPU. RTX installers include the corresponding NVIDIA Video Effects components for NVIDIA Upscaling.
 - **Licenses and credits** · See `Licenses` and `RemotePlay/Licenses`. Neural Rendering code, runtimes, and models are subject to their respective terms.
 
-[Full 2.4 release notes](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.4) · [Previous releases](https://github.com/flwless-love/neural-frame-nr/releases)
+[Full 2.5 release notes](https://github.com/flwless-love/neural-frame-nr/releases/tag/v2.5) · [Previous releases](https://github.com/flwless-love/neural-frame-nr/releases)
 
-### What's new in 2.4
+### What's new in 2.5
 
-- **Steadier Neural Rendering in motion.** Local lighting and contour adjustments reduce brightness flicker during camera pans and trails around moving characters.
-- **NR with Frame Gen.** The app can reuse the processed NR result for repeated capture frames and process distinct frames before interpolation.
-- **More Frame Gen methods.** Universal 2×, FSR 3.1 Frame Gen, and Intel XeSS-FG. The method selector has a new layout. Availability depends on the GPU, driver, and output.
-- **Frame Gen only.** Set up the engine from the home screen and return to your game during the countdown. Select game-window overlay or fullscreen output.
-- **PS5 Streaming.** Adjustable mouse sensitivity, dead zone, and DPI, with updated media queue and video/audio startup handling.
+- **Same-frame comparison.** See the original source and Neural Rendering side by side in Home → Quality. Version 2.5 also revises the 1440p SDR NR color reference.
+- **Native Clarity 1:1.** Reduces blur at the original SDR resolution with RTX Video on supported GPUs.
+- **Frame Gen.** NVIDIA VFG pacing checks for fixed 2× and 3× and a new experimental Radeon VFG mode for 2× SDR.
+- **PS5 Streaming.** Revised analog stick and trigger handling for finer control over LAN and PSN.
+- **Panel.** Temporal Fidelity next to Layers, PC statistics with the panel closed and larger text for capture-card session settings.
+- **AMD edition.** Frame Gen, upscaling and PS5 Streaming work offline. Optional AMD Neural Rendering runtimes and weights are separate from the public package.
 
 ### Getting started
 
@@ -168,13 +170,13 @@ If you see a freeze, FPS drop or stutter, generate a ZIP with **Support / Logs**
 
 This repository contains the public documentation and downloads. Use the portable ZIP or installer EXE to run the Windows app. GitHub's automatically generated **Source code** archives contain the repository's documents and images.
 
-[p20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-2.4-Portable-RTX2000.zip
-[i20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-Setup-2.4-RTX2000.exe
-[p30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-2.4-Portable-RTX3000.zip
-[i30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-Setup-2.4-RTX3000.exe
-[p40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-2.4-Portable-RTX4000.zip
-[i40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-Setup-2.4-RTX4000.exe
-[p50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-2.4-Portable-RTX5000.zip
-[i50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-Setup-2.4-RTX5000.exe
-[pamd]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-2.4-Portable-AMD.zip
-[iamd]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.4/NeuralFrame-Setup-2.4-AMD.exe
+[p20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-2.5-Portable-RTX2000.zip
+[i20]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-Setup-2.5-RTX2000.exe
+[p30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-2.5-Portable-RTX3000.zip
+[i30]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-Setup-2.5-RTX3000.exe
+[p40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-2.5-Portable-RTX4000.zip
+[i40]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-Setup-2.5-RTX4000.exe
+[p50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-2.5-Portable-RTX5000.zip
+[i50]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-Setup-2.5-RTX5000.exe
+[pamd]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-2.5-Portable-AMD.zip
+[iamd]: https://github.com/flwless-love/neural-frame-nr/releases/download/v2.5/NeuralFrame-Setup-2.5-AMD.exe
